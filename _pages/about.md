@@ -10,7 +10,7 @@ redirect_from:
 ### 가천대학교 중독·지역사회건강연구실
 **Addiction Network for Community Health, Outreach, and Research**
 
-**가천대학교 중독·지역사회건강연구실(The ANCHOR Lab)**은 물질 및 행위 중독(디지털 플랫폼 중독 포함)과 정신건강 문제의 사회적 기제를 탐구하고, 지역사회 기반의 효과적인 예방·개입·회복 모델을 연구하는 사회복지 연구실입니다.
+가천대학교 중독·지역사회건강연구실(The ANCHOR Lab)은 물질 및 행위 중독(디지털 플랫폼 중독 포함)과 정신건강 문제의 사회적 기제를 탐구하고, 지역사회 기반의 효과적인 예방·개입·회복 모델을 연구하는 사회복지 연구실입니다.
 
 **The ANCHOR Lab** at Gachon University investigates the social mechanisms of substance use, behavioral addictions, and mental health challenges, advancing community-based prevention, outreach, and recovery models in social work.
 
