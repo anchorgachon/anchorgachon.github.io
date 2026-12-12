@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "The ANCHOR Lab @ Gachon University"
+title: "ANCHOR Lab @ Gachon University"
 author_profile: false
 redirect_from: 
   - /about/
@@ -10,13 +10,13 @@ redirect_from:
 ### 가천대학교 중독·지역사회건강연구실
 **Addiction Network for Community Health, Outreach, and Research**
 
-가천대학교 중독·지역사회건강연구실(The ANCHOR Lab)은 물질 및 행위 중독(디지털 플랫폼 중독 포함)과 정신건강 문제의 사회적 기제를 탐구하고, 지역사회 기반의 효과적인 예방·개입·회복 모델을 연구하는 사회복지 연구실입니다.
+가천대학교 중독·지역사회건강연구실(ANCHOR Lab)은 물질 및 행위 중독(디지털 플랫폼 중독 포함)과 정신건강 문제의 사회적 기제를 탐구하고, 지역사회 기반의 효과적인 예방·개입·회복 모델을 연구하는 사회복지 연구실입니다.
 
 **The ANCHOR Lab** at Gachon University investigates the social mechanisms of substance use, behavioral addictions, and mental health challenges, advancing community-based prevention, outreach, and recovery models in social work.
 
 ---
 
-### 🔬 핵심 연구 분야 (Research Pillars)
+### 📊 핵심 연구 분야 (Research Pillars)
 
 1. **중독 및 정신건강 궤적 연구 (Addiction & Mental Health Trajectories)**
    * 물질 사용 장애, 디지털·스마트폰 중독, 우울 및 사회적 고립의 종단적 변화와 보호·위험 요인 분석
@@ -33,7 +33,7 @@ redirect_from:
 ---
 
 ### 📍 연구실 안내 (Contact & Location)
-* **지도교수 (Principal Investigator):** 박대준 교수 (Dr. Daejun (Aaron) Park, Assistant Professor of Social Welfare)
+* **지도교수 (Principal Investigator):** 박대준 교수 (Dr. Daejun (Aaron) Park)
 * **소속 (Affiliation):** 가천대학교 사회과학대학 사회복지학과 (Department of Social Welfare, Gachon University)
 * **이메일 (Email):** `이메일주소@gachon.ac.kr` *(※ 추후 공식 이메일 입력)*
 * **주소 (Address):** (13120) 경기도 성남시 수정구 성남대로 1342 가천대학교 글로벌캠퍼스 *(※ 추후 연구실 호수 입력)*
