@@ -11,27 +11,18 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* 사회복지학 박사 (Ph.D. in Social Welfare), 뉴욕주립대학교 *(State University of New York at Albany), 2020
+* 사회복지학 석사 (M.S.W. in Social Welfare) 연세대학교 (Yonsei University), 2012
+* 정치학사 (B.A. in Political Science; 사회복지학 복수전공), 연세대학교 (Yonsei University), 2012
 
 Work experience
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* 2026: Associate Professor (Tenured)
+  * Ohio University, Athens, OH
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
-
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
+* 2020-2026: Assistant Professor
+  * Ohio University, Athens, OH
+ 
 Skills
 ======
 * Skill 1
